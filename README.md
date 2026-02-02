@@ -73,6 +73,181 @@ Upload to GitHub Pages for free hosting.
 
 ## index.html
 ```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yuvarani T| Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <div class="navbar">
+    <div class="nav-left">Yuvarani T</div>
+    <div class="nav-center">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#qualification">Qualification</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact-Me</a>
+    </div>
+    <div class="nav-right">
+      <button class="toggle-theme">☀️</button>
+    </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Hi, I'm <span>Yuvarani T</span></h2>
+      <p class="subtitle">Computer Science and IoT Engineering Student</p>
+      <p>Computer Science Engineer | IoT Enthusiast | Data Analyst | Cloud Computing</p>
+      <p class="description">
+        A third-year undergraduate engineering student at Saveetha Engineering College, Chennai, passionate about IoT, AI, and smart systems.
+      </p>
+      <a href="#contact" class="btn">Contact me <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h2>About Me</h2>
+    <p>      I am a passionate and dedicated undergraduate student pursuing a B.E. in Computer Science Engineering (Internet of Things) at Saveetha Engineering College, Chennai, with a CGPA of 8.6 (2022–2026). With a keen interest in integrating smart technology into real-world applications, I specialize in IoT systems, machine learning, and cloud computing. <br><br>
+             I have hands-on experience in building projects like smart irrigation, face detection, fraud detection using ML, and AI-based applications. My goal is to contribute to innovative tech-driven solutions that positively impact society. 
+             I’m also an active participant in hackathons and technical events, always eager to learn and grow.I love building smart systems and solving real-world problems using tech.
+    </p>
+  </section>
+
+  <section class="section" id="education">
+    <h2>Academic Background</h2>
+    <p><strong>Saveetha Engineering College, Chennai</strong></p>
+    <p>B.E. CSE (IoT), 2022–2026 | GPA: 8.6</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+  <h2>Skills</h2>
+  <ul class="item-list">
+    <li><strong>Programming Languages:</strong> Python, C, HTML, Java</li>
+    <li><strong>Cloud Platforms:</strong> AWS, Google Cloud, Things-Speak</li>
+    <li><strong>Databases:</strong> MongoDB, SQL</li>
+    <li><strong>Tools & Technologies:</strong> OpenCV, IoT, FastAPI, Git</li>
+    <li><strong>Soft Skills:</strong> Problem-solving, Communication, Time Management, Teamwork</li>
+  </ul>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+  <h2>Projects</h2>
+  <div class="project-container">
+
+    <!-- Project 1 -->
+    <div class="project-card">
+      <img src="C:\Users\thula\OneDrive\Documents\portfolio\images\chatbot.png" alt="Healthcare Chatbot">
+      <h3>AI-Based Healthcare Chatbot</h3>
+      <p>Smart chatbot for basic medical support using NLP and ML.</p>
+      <button class="details-button" onclick="toggleDetails('project1')">See Details</button>
+      <div class="project-details" id="project1">
+        <p>This chatbot assists users by analyzing symptoms and giving initial medical advice using machine learning and natural language processing. Built with Python, Flask, and healthcare datasets.</p>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      <img src="C:\Users\thula\OneDrive\Documents\portfolio\images\nav.jpg" alt="Nav Tamil App">
+      <h3>Nav Tamil (Airport Assistant)</h3>
+      <p>Helps Tamil-speaking travelers navigate the airport.</p>
+      <button class="details-button" onclick="toggleDetails('project2')">See Details</button>
+      <div class="project-details" id="project2">
+        <p>NavTamil is a bilingual app offering flight status, live chat, weather, voice commands, and maps, all in Tamil and English. Developed with HTML, JavaScript, and React, with real-time APIs.</p>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card">
+      <img src="C:\Users\thula\OneDrive\Documents\portfolio\images\online.png" alt="Fraud Detection System">
+      <h3>Fraud Detection System</h3>
+      <p>Detects fake online transactions using ML.</p>
+      <button class="details-button" onclick="toggleDetails('project3')">See Details</button>
+      <div class="project-details" id="project3">
+        <p>A machine learning model that analyzes transaction data to detect fraud. Integrated into a web app where users can test and visualize transaction security in real-time.</p>
+      </div>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="project-card">
+      <img src="C:\Users\thula\OneDrive\Documents\portfolio\images\face.png" alt="Face Detection">
+      <h3>Face Detection</h3>
+      <p>Facial recognition system using OpenCV.</p>
+      <button class="details-button" onclick="toggleDetails('project4')">See Details</button>
+      <div class="project-details" id="project4">
+        <p>Real-time face detection and recognition using Python, OpenCV, and Haar Cascade classifiers. Can be integrated into security systems or smart authentication.</p>
+      </div>
+    </div>
+
+    <!-- Project 5 -->
+    <div class="project-card">
+      <img src="C:\Users\thula\OneDrive\Documents\portfolio\images\water.png" alt="Smart Fire & Irrigation System">
+      <h3>Fire & Irrigation Automation</h3>
+      <p>IoT systems for safety and smart farming.</p>
+      <button class="details-button" onclick="toggleDetails('project5')">See Details</button>
+      <div class="project-details" id="project5">
+        <p>Built with sensors, microcontrollers, and actuators to detect fire and automate irrigation. Ideal for precision farming and safety automation using IoT frameworks.</p>
+      </div>
+    </div>
+
+  </div>
+  </section>
+
+
+
+  <section class="section" id="certifications">
+  <h2>Certifications</h2>
+  <ul class="cert-list">
+    <li>AWS Certified Cloud Practitioner</li>
+    <li>Google Cloud Associate Cloud Engineer</li>
+    <li>AI and Big Data in IoT</li>
+    <li>MongoDB for Students</li>
+    <li>Cybersecurity for Everyone</li>
+    <li>DevOps – Infosys Springboard</li>
+    <li>Generative AI for Everyone</li>
+    <li>Introduction to Public Speaking – Coursera</li>
+  </ul>
+  </section>
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+  <h2>Contact Me</h2>
+  <div class="contact-container">
+    <form class="contact-form" action="mailto:your-email@example.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <div class="contact-info">
+      <p><strong>Email:</strong> tyuvarani8@gmail.com</p>
+      <p><strong>Phone:</strong> +91 6383257380</p>
+      <p><strong>Location:</strong> Chennai, India</p>
+    </div>
+  </div>
+  </section>
+
+
+  <section class="section" id="cv">
+    <h2>Download CV</h2>
+    <a href="resume.pdf" download class="btn">Download PDF</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Yuvarani T. All rights reserved.</p>
+  </footer>
+</body>
+</html>
 
 ```
 ## CSS
